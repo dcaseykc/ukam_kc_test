@@ -7,6 +7,15 @@ from uk_address_matcher import (
 )
 import duckdb as ddb
 import time
+import logging
+
+logging.basicConfig(
+    filename='debug.log',
+    filemode='w',  # Use 'a' to append, 'w' to overwrite each run
+    encoding='utf-8',
+    level=logging.DEBUG,
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+)
 
 # Init duckdb
 con = ddb.connect()
@@ -20,7 +29,7 @@ findme = ddb.query(
     concat(addr_housenumber, ' ', addr_street, ', ', addr_city, ' ', addr_postcode) as address_concat, 
     addr_postcode as postcode
     from 'https://github.com/dcaseykc/ukam_kc_test/raw/refs/heads/main/osm_addresses.parquet'
-    limit 60000
+    limit 5000
     """)
 
 start = time.perf_counter()
