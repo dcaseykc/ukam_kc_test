@@ -10,7 +10,7 @@ import time
 import logging
 
 logging.basicConfig(
-    filename='debug.log',
+    filename='debug_wsl.log',
     filemode='w',  # Use 'a' to append, 'w' to overwrite each run
     encoding='utf-8',
     level=logging.DEBUG,

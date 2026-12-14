@@ -1,0 +1,189 @@
+2026-12-14 10:49:13,272 - uk_address_matcher - INFO - Address matching started | 5,000 records | Pipeline: Exact -> Unique trigram -> Splink
+2026-12-14 10:49:13,273 - uk_address_matcher - DEBUG - Deriving term frequencies from canonical data
+2026-12-14 10:49:13,276 - uk_address_matcher - INFO - Cleaning for TF derivation: 654,642 records across 10 chunks
+2026-12-14 10:49:13,597 - uk_address_matcher - INFO - Cleaning for TF derivation: chunk 1/10, 65,496/654,642 records
+2026-12-14 10:49:13,900 - uk_address_matcher - INFO - Cleaning for TF derivation: chunk 2/10, 131,039/654,642 records
+2026-12-14 10:49:14,198 - uk_address_matcher - INFO - Cleaning for TF derivation: chunk 3/10, 196,609/654,642 records
+2026-12-14 10:49:14,505 - uk_address_matcher - INFO - Cleaning for TF derivation: chunk 4/10, 262,336/654,642 records
+2026-12-14 10:49:15,007 - uk_address_matcher - INFO - Cleaning for TF derivation: chunk 5/10, 327,849/654,642 records
+2026-12-14 10:49:15,309 - uk_address_matcher - INFO - Cleaning for TF derivation: chunk 6/10, 392,798/654,642 records
+2026-12-14 10:49:15,914 - uk_address_matcher - INFO - Cleaning for TF derivation: chunk 7/10, 457,795/654,642 records
+2026-12-14 10:49:16,200 - uk_address_matcher - INFO - Cleaning for TF derivation: chunk 8/10, 523,536/654,642 records
+2026-12-14 10:49:16,491 - uk_address_matcher - INFO - Cleaning for TF derivation: chunk 9/10, 589,080/654,642 records
+2026-12-14 10:49:16,787 - uk_address_matcher - INFO - Cleaning for TF derivation: chunk 10/10, 654,642/654,642 records
+2026-12-14 10:49:16,788 - uk_address_matcher - INFO - Cleaning for TF derivation completed: 654,642 records
+2026-12-14 10:49:16,830 - uk_address_matcher - DEBUG - Cleaning canonical data
+2026-12-14 10:49:16,833 - uk_address_matcher - INFO - Cleaning and preprocessing: 654,642 records across 10 chunks
+2026-12-14 10:49:17,606 - uk_address_matcher - INFO - Cleaning and preprocessing: chunk 1/10, 65,496/654,642 records
+2026-12-14 10:49:18,356 - uk_address_matcher - INFO - Cleaning and preprocessing: chunk 2/10, 131,039/654,642 records
+2026-12-14 10:49:19,146 - uk_address_matcher - INFO - Cleaning and preprocessing: chunk 3/10, 196,609/654,642 records
+2026-12-14 10:49:19,939 - uk_address_matcher - INFO - Cleaning and preprocessing: chunk 4/10, 262,336/654,642 records
+2026-12-14 10:49:20,731 - uk_address_matcher - INFO - Cleaning and preprocessing: chunk 5/10, 327,849/654,642 records
+2026-12-14 10:49:21,521 - uk_address_matcher - INFO - Cleaning and preprocessing: chunk 6/10, 392,798/654,642 records
+2026-12-14 10:49:22,307 - uk_address_matcher - INFO - Cleaning and preprocessing: chunk 7/10, 457,795/654,642 records
+2026-12-14 10:49:23,074 - uk_address_matcher - INFO - Cleaning and preprocessing: chunk 8/10, 523,536/654,642 records
+2026-12-14 10:49:23,840 - uk_address_matcher - INFO - Cleaning and preprocessing: chunk 9/10, 589,080/654,642 records
+2026-12-14 10:49:24,636 - uk_address_matcher - INFO - Cleaning and preprocessing: chunk 10/10, 654,642/654,642 records
+2026-12-14 10:49:24,646 - uk_address_matcher - INFO - Cleaning and preprocessing completed: 654,642 records
+2026-12-14 10:49:24,648 - uk_address_matcher - DEBUG - Deriving adjacent-record distinguishing tokens
+2026-12-14 10:49:25,141 - uk_address_matcher - DEBUG - Adjacent-record distinguishing tokens derived
+2026-12-14 10:49:25,153 - uk_address_matcher - INFO - Applying term frequencies: 654,642 records across 10 chunks
+2026-12-14 10:49:25,596 - uk_address_matcher - INFO - Applying term frequencies: chunk 1/10, 65,465/654,642 records
+2026-12-14 10:49:26,090 - uk_address_matcher - INFO - Applying term frequencies: chunk 2/10, 130,930/654,642 records
+2026-12-14 10:49:26,636 - uk_address_matcher - INFO - Applying term frequencies: chunk 3/10, 196,395/654,642 records
+2026-12-14 10:49:28,131 - uk_address_matcher - INFO - Applying term frequencies: chunk 4/10, 261,860/654,642 records
+2026-12-14 10:49:28,564 - uk_address_matcher - INFO - Applying term frequencies: chunk 5/10, 327,325/654,642 records
+2026-12-14 10:49:30,425 - uk_address_matcher - INFO - Applying term frequencies: chunk 6/10, 392,790/654,642 records
+2026-12-14 10:49:30,863 - uk_address_matcher - INFO - Applying term frequencies: chunk 7/10, 458,255/654,642 records
+2026-12-14 10:49:32,748 - uk_address_matcher - INFO - Applying term frequencies: chunk 8/10, 523,720/654,642 records
+2026-12-14 10:49:33,158 - uk_address_matcher - INFO - Applying term frequencies: chunk 9/10, 589,185/654,642 records
+2026-12-14 10:49:35,079 - uk_address_matcher - INFO - Applying term frequencies: chunk 10/10, 654,642/654,642 records
+2026-12-14 10:49:35,079 - uk_address_matcher - INFO - Applying term frequencies completed: 654,642 records
+2026-12-14 10:49:35,080 - uk_address_matcher - DEBUG - Finalizing prepared address table
+2026-12-14 10:49:35,091 - uk_address_matcher - DEBUG - Prepared address table finalized
+2026-12-14 10:49:35,141 - uk_address_matcher - INFO - Deriving canonical postcode features: 654,642 records
+2026-12-14 10:49:35,500 - uk_address_matcher - INFO - Deriving canonical postcode features completed: 654,642 records
+2026-12-14 10:49:35,895 - uk_address_matcher - DEBUG - Building inverted index from canonical data
+2026-12-14 10:49:35,900 - uk_address_matcher - INFO - Building inverted index (bigram): 654,642 records
+2026-12-14 10:49:36,320 - uk_address_matcher - INFO - Building inverted index (bigram) completed: 654,642 records
+2026-12-14 10:49:36,320 - uk_address_matcher - INFO - Building inverted index (trigram): 654,642 records
+2026-12-14 10:49:36,939 - uk_address_matcher - INFO - Building inverted index (trigram) completed: 654,642 records
+2026-12-14 10:49:36,962 - uk_address_matcher - DEBUG - Cleaning messy data
+2026-12-14 10:49:36,972 - uk_address_matcher - INFO - Cleaning and preprocessing: 5,000 records
+2026-12-14 10:49:37,089 - uk_address_matcher - INFO - Cleaning and preprocessing completed: 5,000 records
+2026-12-14 10:49:37,104 - uk_address_matcher - INFO - Applying term frequencies: 5,000 records
+2026-12-14 10:49:37,308 - uk_address_matcher - INFO - Applying term frequencies completed: 5,000 records
+2026-12-14 10:49:37,309 - uk_address_matcher - DEBUG - Finalizing prepared address table
+2026-12-14 10:49:37,311 - uk_address_matcher - DEBUG - Prepared address table finalized
+2026-12-14 10:49:37,311 - uk_address_matcher - DEBUG - Deriving messy road blocking keys from canonical catalogue
+2026-12-14 10:49:37,625 - uk_address_matcher - DEBUG - Stage 'exact_matches' completed in 0m 00s.
+2026-12-14 10:49:37,626 - uk_address_matcher - INFO - Exact matching completed in 0.25s | Matched: 0 | Remaining: 5,000
+2026-12-14 10:49:38,766 - uk_address_matcher - DEBUG - Stage 'unique_trigram' completed in 0m 01s.
+2026-12-14 10:49:38,766 - uk_address_matcher - INFO - Unique trigram matching completed in 1.14s | Matched: 1,780 | Remaining: 3,220
+2026-12-14 10:49:39,298 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,299 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,299 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,299 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,301 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,302 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,303 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,303 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,304 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,304 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,305 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,305 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,306 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,306 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,306 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,306 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,307 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,307 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,307 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,308 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,376 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,376 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,377 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,377 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,377 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,377 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,378 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,378 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,378 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,379 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,379 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,379 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,512 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,512 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,512 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,512 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,517 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,517 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,520 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,521 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,521 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,521 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,635 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,635 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,635 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,636 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,636 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,636 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:39,720 - splink.internals.cache_dict_with_logging - DEBUG - Using cache for template name __splink__df_concat_with_tf with physical name __splink__df_concat_with_tf_ebt9j102
+2026-12-14 10:49:39,847 - splink.internals.database_api - DEBUG - Executing sql to create __splink__marginal_exploded_ids_blocking_rule_mk_7 as physical name __splink__marginal_exploded_ids_blocking_rule_mk_7_915e64f3a
+2026-12-14 10:49:39,881 - splink.internals.database_api - DEBUG - Executing sql to create __splink__blocked_id_pairs as physical name __splink__blocked_id_pairs_de22ed6be
+2026-12-14 10:49:40,843 - uk_address_matcher - DEBUG - Blocking time: 1.12 seconds
+2026-12-14 10:49:40,890 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:40,890 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:40,890 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:40,890 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:40,897 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:40,897 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:40,901 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:40,901 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:40,901 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:40,901 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,031 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,032 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,032 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,033 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,033 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,033 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,151 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,151 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,151 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,151 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,155 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,155 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,158 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,159 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,159 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,159 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,241 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,241 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,242 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,242 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,242 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,242 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,349 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,349 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,350 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,350 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,354 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,354 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,357 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,358 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,358 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,358 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,361 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,361 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,361 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,362 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,445 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,446 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,446 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,446 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,446 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,446 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,545 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,546 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,546 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,546 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,550 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,551 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,554 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,554 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,554 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,555 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,676 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,676 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,676 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,677 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,677 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,677 - sqlglot - INFO - Applying array index offset (-1)
+2026-12-14 10:49:41,745 - splink.internals.database_api - DEBUG - Executing sql to create __splink__df_predict as physical name __splink__df_predict_3b1c29510
+2026-12-14 10:50:31,022 - uk_address_matcher - DEBUG - Predict time: 50.17 seconds
+2026-12-14 10:50:31,022 - splink.internals.splink_dataframe - DEBUG - Dropping table with templated name __splink__marginal_exploded_ids_blocking_rule_mk_7 and physical name __splink__marginal_exploded_ids_blocking_rule_mk_7_915e64f3a
+2026-12-14 10:50:31,023 - splink.internals.splink_dataframe - DEBUG - Dropping table with templated name __splink__blocked_id_pairs and physical name __splink__blocked_id_pairs_de22ed6be
+2026-12-14 10:50:59,612 - uk_address_matcher - DEBUG - Stage 'splink' completed in 1m 21s.
+2026-12-14 10:50:59,629 - uk_address_matcher - INFO - Splink matching completed in 80.84s | Matched: 2,084 | Remaining: 1,136
+2026-12-14 10:50:59,766 - uk_address_matcher - INFO - Address matching completed | 5,000 records | 1m 46s | ~47 records/s | Matched: 3,864 | Unmatched: 1,136 | Match rate: 77.3%
